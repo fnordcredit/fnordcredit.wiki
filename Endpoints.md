@@ -11,3 +11,9 @@
   * Parameters:
     * username _(Name of user)_
     * delta _(Creditdelta (negative values for withdraw; positive values for deposit))_
+
+* **GET** `/users/all` _(Get all users)_
+
+* **GET** `/transactions/all` _(Get all transactions)_
+
+* **GET** `/transactions/$name` _(Get all transactions of user with username $name)_
