@@ -10,7 +10,7 @@
 * **POST** `/user/credit` _(Change credit of user)_
   * Parameters:
     * username _(Name of user)_
-    * delta _(Creditdelta (negative values for withdraw; positive values for deposit))_
+    * delta _(Credit delta (negative values for withdraw; positive values for deposit))_
 
 * **GET** `/users/all` _(Get all users)_
 
