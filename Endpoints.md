@@ -1,3 +1,3 @@
 * POST `/user/add`
-** Parameters:
-*** username
+  * Parameters:
+    * username
