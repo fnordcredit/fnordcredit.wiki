@@ -5,7 +5,7 @@
 * **POST** `/user/rename` _(Rename a user)_
   * Parameters:
     * username _(Current name of user)_
-    * newname _(Name name of user)_
+    * newname _(New name of user)_
 
 * **POST** `/user/credit` _(Change credit of user)_
   * Parameters:
