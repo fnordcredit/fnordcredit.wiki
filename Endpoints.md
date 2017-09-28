@@ -1,7 +1,6 @@
 For all requests on `/user/` you should provide the `X-User-Pincode` header containing the pincode if the user account is protected.
 
 * **GET** `/user/:id` _(Get user details)_
-  * Parameters:
 
 * **POST** `/user/add` _(Add a new user)_
   * Parameters:
@@ -13,7 +12,6 @@ For all requests on `/user/` you should provide the `X-User-Pincode` header cont
     * newname _(New name of user)_
 
 * **DELETE** `/user/:id` _(Delete a user)_
-  * Parameters
 
 * **POST** `/user/credit` _(Change credit of user)_
   * Parameters:
